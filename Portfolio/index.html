@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anil Kumar | Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0; padding: 0;
+      background: linear-gradient(to right, #f0f2f5, #dfe6e9);
+      color: #2c3e50;
+    }
+    header {
+      background: linear-gradient(to right, #2c3e50, #34495e);
+      color: #fff;
+      padding: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .header-left {
+      text-align: left;
+    }
+    .header-left h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    .header-left h2 {
+      margin: 5px 0;
+      font-size: 1.3em;
+      font-weight: normal;
+      color: #f1c40f;
+    }
+    .profile-photo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 2px solid #f1c40f;
+      object-fit: cover;
+    }
+    nav {
+      margin-top: 15px;
+    }
+    nav a {
+      color: #f1c40f;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: #e67e22; }
+    section {
+      padding: 40px; max-width: 900px; margin: auto;
+    }
+    h2 { color: #2980b9; border-bottom: 2px solid #3498db; padding-bottom: 5px; }
+    .card {
+      background: #fff; padding: 20px; margin: 20px 0;
+      border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .resume-btn {
+      display: inline-block;
+      background: #e67e22; color: #fff;
+      padding: 12px 25px; border-radius: 5px;
+      text-decoration: none; margin-top: 15px;
+      font-weight: bold;
+    }
+    .resume-btn:hover { background: #d35400; }
+    footer {
+      background: #2c3e50; color: #fff;
+      text-align: center; padding: 20px;
+    }
+
+     .contact-links {
+      font-size: 1.1em;
+      font-weight: bold;
+      text-align: center;
+      margin: 20px 0;
+    }
+    .contact-links a {
+      color: #2c3e50;   /* normal text color */
+      text-decoration: none; /* no underline */
+      margin: 0 15px;
+    }
+    .contact-links a:hover {
+      color: #e67e22;   /* highlight on hover */
+    }
+    footer p {
+      margin: 5px 0;
+      font-size: 1em;
+    }
+    footer .contact-links a {
+      color: #f1c40f;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    footer .contact-links a:hover {
+      color: #e67e22;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <h1>Anil Kumar</h1>
+    <h2>Software Developer</h2>
+    <nav>
+      <a href="#contact">Contact</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+    </nav>
+    <a class="resume-btn" href="./ANIL KUMAR Resume-3.pdf">📄 Resume</a>
+  </div>
+
+  <div class="header-right">
+    <!-- Replace profile.jpg with your actual photo file -->
+    <img src="./profile image anil.jpeg" alt="Profile Photo" class="profile-photo">
+  </div>
+</header>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="contact-links">
+      <a href="tel:+918197611269">+91 8197611269</a> 
+      <a href="mailto:anilkumaranil2980@gmail.com">anilkumaranil2980@gmail.com</a>  
+      <a href="https://linkedin.com/in/anil-kumar-189238226" target="_blank">LinkedIn</a> 
+      <a href="https://github.com/AnilKumar2912" target="_blank">GitHub</a>
+  </p>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a Computer Science graduate from Visvesvaraya Technological University with hands-on experience in full-stack web development, AI/ML, and embedded systems. My journey includes designing mission-critical aerospace interfaces at Hindustan Aeronautics Limited, building responsive web applications at Composoft Technologies, and developing high-accuracy deep learning models at Al Robosoft.</p>
+  <p>Beyond technical expertise, I thrive on collaborative problem-solving and applying real-world solutions. My passion lies in bridging software engineering with intelligent systems, and my long-term goal is to pursue advanced research in cybersecurity and intelligent systems.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card">
+    <p><strong>Programming:</strong> Python, C++, SQL, HTML, CSS, JavaScript</p>
+    <p><strong>Tools:</strong> MongoDB, SCADE Suite, Gaudi, ATeam</p>
+    <p><strong>Soft Skills:</strong> Collaboration, Problem-solving, Analytical Thinking</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Work Experience</h2>
+  <div class="card">
+    <h3>Apprentice – Hindustan Aeronautics Limited (2024–2025)</h3>
+    <p> Designed and tested SCADE displays, SCADE Suite, MTC testing, Unit testing for SMFD software. <br> 
+        Designed pilot helmet display (HMD) using Gaudi and ATeam Software. <br>
+        Created essential flight control displays, improving interface for LCA Mk1, LCA Mk1A, KUAV and CATS Warrior. <br>
+        Learned and applied advanced system design techniques and testing during training. </p>
+  </div>
+  <div class="card">
+    <h3>Intern – Composoft Technologies (2023)</h3>
+    <p> Developed and maintained responsive web applications, ensuring 100% cross-browser compatibility. <br>
+        Optimized website performance, reducing page load times by 30%. <br>
+        Implemented secure user authentication and payment processing systems, boosting conversion rates by 25%.</p>
+  </div>
+  <div class="card">
+    <h3>Intern – Al Robosoft (2023)</h3>
+    <p> Developed and trained deep learning models for image classification, achieving a 95% accuracy rate. <br> 
+       Collaborated with cross-functional teams to identify AI solutions, increasing customer satisfaction by 10%.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>Real-Time Voice Cloning</h3>
+    <p><strong>Technologies:</strong> Python, NumPy</p>
+    <p>Designed and implemented a real-time voice cloning system using deep learning techniques. <br>
+      Developed a three-stage pipeline for voice encoding, speech synthesis, and audio generation.</p>
+  </div>
+  <div class="card">
+    <h3>Event Planning Website</h3>
+    <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+    <p>Designed a responsive event planning platform, enabling real-time updates and cross-device compatibility. <br>
+       Integrated real-time chat and notification systems, enhancing communication for users. </p>
+  </div>
+  <div class="card">
+    <h3>AI-Driven Customer Insights</h3>
+    <p><strong>Technologies:</strong> Python, scikit-learn, pandas</p>
+    <p>Pre-processed and analysed customer reviews using NLP techniques to uncover insights. <br>
+       Built and evaluated an AI model, achieving a 95% prediction accuracy.</p>
+  </div>
+</section>
+
+<footer>
+  <p class="contact-links">
+    <a href="tel:+918197611269">+91 8197611269</a> <br>
+    <a href="mailto:anilkumaranil2980@gmail.com">anilkumaranil67928@gmail.com</a>
+  </p>
+  <p>© 2026 Anil Kumar | Portfolio</p>
+</footer>
+
+</body>
+</html>
